@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Areeba — My Story</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: #f3ecee;
+      color: #2b2629;
+      line-height: 1.65;
+      padding: 36px 20px;
+    }
+    .page { max-width: 960px; margin: 0 auto; }
+    .hero {
+      background: #d68597;
+      color: #ffffff;
+      border-radius: 20px;
+      padding: 28px 32px;
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      box-shadow: 0 10px 28px rgba(105, 44, 62, 0.14);
+      margin-bottom: 24px;
+    }
+    .avatar {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      border: 3px solid #ffffff;
+      background: rgba(255, 255, 255, 0.24);
+      color: #ffffff;
+      font-size: 40px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      user-select: none;
+    }
+    .pill {
+      display: inline-block;
+      background: #ffffff;
+      color: #4b2430;
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .hero h1 { font-size: 2.2rem; line-height: 1.15; margin-bottom: 6px; }
+    .tagline { font-size: 1rem; color: #fff6f8; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-bottom: 20px; }
+    .card {
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 6px 20px rgba(43, 38, 41, 0.06);
+    }
+    .card h2 { font-size: 1.15rem; color: #7c243b; margin-bottom: 10px; }
+    .divider { height: 2px; background: #e9c9d1; margin-bottom: 14px; }
+    .card p { font-size: 0.96rem; color: #3a3437; }
+    .footer { text-align: center; color: #7b6f75; font-size: 0.9rem; margin-top: 28px; }
+    @media (max-width: 780px) {
+      .hero { flex-direction: column; text-align: center; }
+      .grid-3 { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <div class="avatar" aria-label="Areeba">A</div>
+      <div>
+        <span class="pill">16 &bull; ICS Student &bull; Rawalpindi</span>
+        <h1>Areeba</h1>
+        <p class="tagline">A girl with big dreams, working hard, and a simple wish to build a life I can be proud of.</p>
+      </div>
+    </header>
+
+    <section class="grid-3">
+      <article class="card">
+        <h2>My Studies</h2>
+        <div class="divider"></div>
+        <p>
+          I am in 1st Year ICS at Dr. A.Q. Khan College after finishing Matric at Buraq Secondary School.
+          I am trying my best to keep good percentage, working hard to achieve my goals and my first
+          priority is to chase my dreams.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>Efforts for my dreams</h2>
+        <div class="divider"></div>
+        <p>
+          Right now I am taking small steps in HTML and CSS and getting curious about online shopping
+          and business systems. I don't know everything yet, but I'm not afraid to start with small steps.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>My favourite escapes</h2>
+        <div class="divider"></div>
+        <p>
+          Playing badminton, getting lost in novels, making paper crafts and cards, and sometimes just
+          resting or scrolling when my head needs a break.
+        </p>
+      </article>
+    </section>
+
+    <section class="card">
+      <h2>My Biggest Dreams</h2>
+      <div class="divider"></div>
+      <p>
+        Roots in Sargodha and home in Rawalpindi. I want to stand on my own feet, study abroad if Allah
+        wills, make my parents proud, wanna be independent and I'm aiming for a future where my hard work
+        opens doors that once felt far away. I really want my parents to rest easy and if I ever make it,
+        I want to walk beside my parents in Makkah and Madinah.
+      </p>
+    </section>
+
+    <footer class="footer">
+      Made by me &mdash; simple, real, still growing. &bull; v3
+    </footer>
+  </main>
+</body>
+</html>
